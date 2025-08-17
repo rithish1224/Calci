@@ -1,0 +1,38 @@
+.bmi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.bmi-container{
+    background-color: rgb(226, 226, 226);
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+}
+.i-1{
+    margin-top: 50px;
+    margin-left: 25px;
+}
+
+.i-2{
+    margin-left: 25px;
+    margin-top: 25px;
+}
+
+.b{
+    width: 70px;
+    padding: 4px;
+    margin-left: 25px;
+    margin-top: 15px;
+    border-radius: 10px;
+
+}
+
+.result{
+    margin-left: 25px;
+    margin-top: 15px;
+}
